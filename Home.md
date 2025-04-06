@@ -3,23 +3,23 @@
 ## The Barebones
 `import sajilopygame from sajilopygame
 
-# Instantiating the object; here you can supply wwidth(window width) and wheight(window height) as values
-# by default it is set to wwidth = 800, wheight = 600
+Instantiating the object; here you can supply wwidth(window width) and wheight(window height) as values
+ by default it is set to wwidth = 800, wheight = 600
 game = sajilopygame()
 
-# title of the window
+ title of the window
 game.window_title("Space Invaders")
 
-# icon of the window
+ icon of the window
 game.favicon("ufo.png")
 
-# creating an object bullet
+ creating an object bullet
 game.create_object(image_path="bullet.png", org=(370 + 16, 480 + 10))
 
-# creating a player
+ creating a player
 game.create_player(image_path="spaceship.png", org=(370, 480))
 
-# creating an enemy
+ creating an enemy
 game.create_enemy(image_path="alien.png", org=(370, 40))
 
 while True:
