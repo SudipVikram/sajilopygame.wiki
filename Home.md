@@ -1,6 +1,3 @@
-Great! Here's the **formatted Markdown** you can **copy-paste directly into your GitHub Wiki's Home page** (or any wiki page):
-
-```markdown
 # 🕹️ Welcome to SajiloPyGame Wiki
 
 **SajiloPyGame** is a beginner-friendly Python module built on top of the popular `pygame` library. It simplifies game development for students, hobbyists, and beginners, especially in Nepal, by abstracting the complex parts of `pygame` into easier functions and classes.
@@ -104,5 +101,3 @@ Let me know if you want me to help set up subpages like:
 - `Examples`
 - `Functions-and-Usage`
 - `For-Educators`
-
-Would you like me to generate those as well?
