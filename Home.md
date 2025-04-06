@@ -43,16 +43,20 @@ sajilopygame/
 
 ---
 
-## ✨ Sample Code
+## ✨ Barebone Code
 
-Here’s how easy it is to draw a circle using SajiloPyGame:
+Here’s how easy it is to start using SajiloPyGame:
 
 ```python
-from sajilopygame import *
+from sajilopygame import sajilopygame
 
-window(800, 600)
-circle("red", 400, 300, 50)
-update()
+# initializing
+game = sajilopygame()
+# adding a title to the window
+game.window_title("Space Invaders")
+adding an icon to the window
+game.favicon("ufo.png")
+
 ```
 
 ---
@@ -95,9 +99,3 @@ For questions, suggestions, or collaborations, please open an issue or contact v
 ---
 
 ```
-
-Let me know if you want me to help set up subpages like:
-- `Getting-Started`
-- `Examples`
-- `Functions-and-Usage`
-- `For-Educators`
