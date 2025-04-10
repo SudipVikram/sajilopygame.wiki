@@ -1,4 +1,4 @@
-# 📘 Function Descriptions
+# 📘 Functions in sajilopygame and what they do.
 
 This page lists and explains all the core functions available in the `sajilopygame` library.
 
