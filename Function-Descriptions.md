@@ -3,105 +3,284 @@
 This page lists and explains all the core functions available in the `sajilopygame` library.
 
 ---
+# List of Functions in `sajilopygame`
 
-## 🎮 Initialization & Setup
+### `__init__`
 
-### `__init__(wwidth=800, wheight=600)`
-Initializes the game window, sets dimensions, and prepares key states and trigger systems.
+**Description:**
+Initializes the game window, screen dimensions, movement states, key mappings, trigger states, collision logic, sound settings, and life tracking.
 
-### `window_title(title)`
+---
+
+### `refresh_window`
+
+**Description:**
+Updates the window display, handles event detection for quit and keypresses, manages position updates for entities, triggers, collisions, and checks for game over state.
+
+---
+
+### `window_title`
+
+**Description:**
 Sets the title of the game window.
 
-### `favicon(image_path)`
-Sets the window icon using the image provided at `image_path`.
+---
 
-### `background_color(color)`
-Fills the game window with a solid background color (RGB tuple).
+### `favicon`
 
-### `background_image(image_path)`
-Sets an image as the background.
+**Description:**
+Sets the window icon from an image file.
 
 ---
 
-## 🧍 Player, Enemy & Object Management
+### `background_color`
 
-### `create_player(image_path, org=(370,480))`
-Loads a player image and sets its initial position.
-
-### `load_player()`
-Draws the player image on the screen.
-
-### `create_enemy(image_path, org=(370,40))`
-Loads an enemy image and sets its initial position.
-
-### `load_enemy()`
-Draws the enemy image on the screen.
-
-### `create_object(image_path, org=(370,240))`
-Loads an object image and sets its initial position.
-
-### `load_object()`
-Draws the object image on the screen.
+**Description:**
+Fills the window with a solid color background.
 
 ---
 
-## 🎮 Movement Control
+### `background_image`
 
-### `assign_lr_keys(type="player", intensity=(1,1))`
-Assigns left/right key movement for a `player`, `enemy`, or `object`.  
-`intensity` defines how fast they move.
-
-### `assign_ud_keys(type="player", intensity=(1,1))`
-Assigns up/down key movement.  
-Same `type` and `intensity` parameters as `assign_lr_keys`.
+**Description:**
+Loads and sets an image as the background for the window.
 
 ---
 
-## 🧭 Position and Size Utilities
+### `create_player`
 
-### `find_player_position()`
-Returns the `(x, y)` coordinates of the player.
-
-### `find_enemy_position()`
-Returns the `(x, y)` coordinates of the enemy.
-
-### `find_object_position()`
-Returns the `(x, y)` coordinates of the object.
-
-### `update_player_position(x, y)`
-Manually sets the player's position.
-
-### `update_enemy_position(x, y)`
-Manually sets the enemy's position.
-
-### `update_object_position(x, y)`
-Manually sets the object's position.
-
-### `find_player_size()`
-Returns the `(width, height)` of the player sprite.
-
-### `find_enemy_size()`
-Returns the `(width, height)` of the enemy sprite.
-
-### `find_object_size()`
-Returns the `(width, height)` of the object sprite.
+**Description:**
+Initializes and places a player sprite on the screen.
 
 ---
 
-## ⛔ Boundary Constraints
+### `load_player`
 
-### `bound_player_to_window()`
-Ensures the player cannot move outside the screen window.
-
-### `bound_enemy_to_window()`
-Ensures the enemy cannot move outside the screen window.
+**Description:**
+Displays the player sprite and updates it based on key press directions if alternate directional images are available.
 
 ---
 
-## 🔁 Game Loop Utilities
+### `create_enemy`
 
-### `refresh_window()`
-Handles screen update, key events, and input-based movement.  
-Also handles trigger events and quitting the game (like pressing `Esc` or clicking the close button).
+**Description:**
+Initializes and places an enemy sprite on the screen.
+
+---
+
+### `load_enemy`
+
+**Description:**
+Displays the enemy sprite and updates it based on key press directions if alternate directional images are available.
+
+---
+
+### `create_object`
+
+**Description:**
+Initializes and places a generic object sprite on the screen.
+
+---
+
+### `load_object`
+
+**Description:**
+Displays the object sprite and updates it based on key press directions if alternate directional images are available.
+
+---
+
+### `assign_lr_keys`
+
+**Description:**
+Assigns left/right arrow key movement for player, enemy, or object with specified intensity.
+
+---
+
+### `assign_ud_keys`
+
+**Description:**
+Assigns up/down arrow key movement for player, enemy, or object with specified intensity.
+
+---
+
+### `find_position`
+
+**Description:**
+Returns the current position (x, y) of the player, enemy, or object.
+
+---
+
+### `update_position`
+
+**Description:**
+Manually sets the position (x, y) of the player, enemy, or object.
+
+---
+
+### `find_size`
+
+**Description:**
+Returns the dimensions (width, height) of the player, enemy, or object.
+
+---
+
+### `bound_to_window`
+
+**Description:**
+Prevents the entity from moving outside the window boundaries.
+
+---
+
+### `move_left_to_right`
+
+**Description:**
+Moves the selected entity horizontally to the right.
+
+---
+
+### `move_right_to_left`
+
+**Description:**
+Moves the selected entity horizontally to the left.
+
+---
+
+### `move_top_to_bottom`
+
+**Description:**
+Moves the selected entity vertically downward.
+
+---
+
+### `move_bottom_to_top`
+
+**Description:**
+Moves the selected entity vertically upward.
+
+---
+
+### `detect_edge`
+
+**Description:**
+Detects if an entity is at the edge of the window and returns which edge was hit (top, bottom, left, right).
+
+---
+
+### `bounce_left_right`
+
+**Description:**
+Makes an entity bounce between left and right edges.
+
+---
+
+### `bounce_up_down`
+
+**Description:**
+Makes an entity bounce between top and bottom edges.
+
+---
+
+### `bounce_top_bottom`
+
+**Description:**
+Alias of `bounce_up_down`—makes an entity bounce vertically.
+
+---
+
+### `assign_trigger`
+
+**Description:**
+Assigns a movement trigger to an entity with direction and speed.
+
+---
+
+### `trigger`
+
+**Description:**
+Executes the trigger movement based on the assigned direction and type.
+
+---
+
+### `assign_collision_effect`
+
+**Description:**
+Defines the behavior on collision for an entity (`disappear`, `random`, etc.).
+
+---
+
+### `limit_randomness`
+
+**Description:**
+Applies random repositioning to an entity within x and y limits upon collision.
+
+---
+
+### `detect_collision`
+
+**Description:**
+Checks for a collision between two entities and triggers the assigned collision behavior if they collide.
+
+---
+
+### `move_to_random`
+
+**Description:**
+Moves the specified entity to a random position within the window.
+
+---
+
+### `display_score`
+
+**Description:**
+Displays the score (collision count) on the screen.
+
+---
+
+### `get_score`
+
+**Description:**
+Returns the current collision count.
+
+---
+
+### `load_sound`
+
+**Description:**
+Loads and sets up sounds for background, collision, randomness, trigger, and death events.
+
+---
+
+### `update_max_lives`
+
+**Description:**
+Sets the maximum number of lives.
+
+---
+
+### `decrease_life`
+
+**Description:**
+Reduces the player’s life count by one and plays death sound if enabled.
+
+---
+
+### `increase_life`
+
+**Description:**
+Increases the player’s life count by one.
+
+---
+
+### `display_lives`
+
+**Description:**
+Displays the current number of lives on the screen.
+
+---
+
+### `game_over`
+
+**Description:**
+Triggers the game over screen and pauses the program until the user closes the window.
 
 ---
